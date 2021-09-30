@@ -1,1 +1,1 @@
-Welcome to the osciloskop wiki!
+Vpravo sú stránky stretnutí.
